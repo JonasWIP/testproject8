@@ -1,0 +1,5 @@
+# Port Configuration
+HOST_PORT=5131
+CONTAINER_PORT=5000
+TEMPLATE=flask
+CREATED_AT=unknown
